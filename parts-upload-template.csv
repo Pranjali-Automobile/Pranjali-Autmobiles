@@ -1,0 +1,2 @@
+part_number,name,category,brand,price,description,vehicle_fitment,is_published
+BOS-001,Engine Oil Filter,Filters,Bosch,450,Oil filter,Vehicle make/model/year,true
