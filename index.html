@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranjali Automobiles | Authorised Bosch Car Service</title>
+<meta name="description" content="Pranjali Automobiles — Authorised Bosch Car Service for professional multi-brand car servicing, diagnostics and repairs.">
+<style>
+:root{--red:#e20015;--blue:#123b5d;--dark:#111315;--light:#f4f5f6;--muted:#69727b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#20252a;line-height:1.55}a{text-decoration:none;color:inherit}.container{width:min(1180px,92%);margin:auto}
+.top{background:#111315;color:#fff;font-size:13px}.top .container{display:flex;justify-content:space-between;padding:8px 0}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e5e7eb}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center}.mark{width:48px;height:48px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:9px;font-weight:900;text-align:center}.brand strong{display:block;font-size:18px}.brand small{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);font-weight:bold}
+.links{display:flex;align-items:center;gap:25px;font-size:14px;font-weight:700}.links a:hover{color:var(--red)}
+.btn{display:inline-block;border:0;border-radius:7px;padding:14px 21px;font-weight:800;cursor:pointer}.red{background:var(--red);color:#fff}.outline{border:1px solid #fff;color:#fff}.dark{background:var(--dark);color:#fff}
+.hero{min-height:640px;color:#fff;display:flex;align-items:center;background:linear-gradient(90deg,rgba(8,10,12,.9),rgba(8,10,12,.45),rgba(8,10,12,.15)),url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1800&q=85') center/cover}.hero h1{font-size:clamp(42px,6vw,74px);line-height:1.02;letter-spacing:-2px;max-width:780px;margin:12px 0 22px}.hero p{font-size:18px;max-width:650px;color:#e5e9ec;margin-bottom:30px}.eyebrow{font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.eyebrow span{color:#ff3448}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.trust{background:var(--blue);color:#fff}.trust .container{display:grid;grid-template-columns:repeat(4,1fr)}.trust div{padding:18px;text-align:center;border-right:1px solid #ffffff22;font-size:12px;font-weight:800}
+section{padding:85px 0}.alt{background:var(--light)}.head{max-width:720px;margin-bottom:40px}.kicker{color:var(--red);font-size:12px;font-weight:900;letter-spacing:1.8px;text-transform:uppercase}.head h2{font-size:44px;line-height:1.1;margin:10px 0}.lead{color:var(--muted);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{padding:25px;border:1px solid #e1e5e8;border-radius:15px;background:#fff;min-height:175px}.card:hover{box-shadow:0 15px 35px #00000012;transform:translateY(-3px)}.num{width:40px;height:40px;border-radius:9px;background:#fbe5e8;color:var(--red);display:grid;place-items:center;font-weight:900;margin-bottom:16px}.card h3{font-size:17px;margin:0 0 8px}.card p{font-size:13px;color:var(--muted);margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.darkpanel{background:var(--dark);color:#fff;border-radius:22px;padding:45px}.darkpanel h2{font-size:40px;line-height:1.1}.darkpanel p{color:#c4cbd0}.list{display:grid;gap:14px;margin-top:25px}.item{display:flex;gap:10px}.check{background:var(--red);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;flex:0 0 22px}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{padding:23px;border:1px solid #e1e5e8;border-radius:14px}.step b{font-size:11px;color:var(--red);letter-spacing:1px}.step h3{font-size:17px}.step p{font-size:13px;color:var(--muted)}
+
+footer{background:#0d0f11;color:#fff;padding:45px 0 20px}.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.foot p,.foot a{font-size:13px;color:#aeb6bc}.foot a{display:block;margin:7px 0}.copy{border-top:1px solid #ffffff18;margin-top:30px;padding-top:18px;color:#7f878e;font-size:12px}
+.parts-mobile{display:none}
+@media(max-width:900px){.parts-mobile{display:inline-block;color:#e20015;font-size:11px;font-weight:800;border:1px solid #e20015;padding:9px 10px;border-radius:6px}.header-book{padding:10px 9px;font-size:11px}.links{display:none}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}.trust .container{grid-template-columns:repeat(2,1fr)}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){section{padding:62px 0}.hero{min-height:580px}.hero h1{font-size:46px}.grid,.process,.foot{grid-template-columns:1fr}.trust .container{grid-template-columns:repeat(2,1fr)}.trust div{padding:13px 6px;font-size:10px}.cta .container{display:block}.cta .btn{margin-top:20px}.brand strong{font-size:14px}.brand small{font-size:8px}}
+
+/* --- Automotive service journey redesign --- */
+.process-section{padding:92px 0 78px;background:#111315;color:#fff;position:relative;overflow:hidden}
+.process-section:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.9%,rgba(255,255,255,.025) 50%,transparent 50.1%),linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:100% 100%,48px 48px,48px 48px;pointer-events:none}
+.process-section .container{position:relative;z-index:1}
+.process-intro{display:grid;grid-template-columns:1fr .7fr;gap:70px;align-items:end;margin-bottom:65px}
+.process-intro h2{font-size:clamp(34px,4vw,54px);line-height:1.04;letter-spacing:-1.5px;margin:10px 0 0}
+.process-intro p{color:#aeb6bc;font-size:15px;max-width:470px;margin:0}
+.process-section .kicker{color:#ff3347}
+.service-line{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.service-line:before{content:"";position:absolute;top:29px;left:5%;right:5%;height:1px;background:#3a3f43}
+.service-stage{position:relative;padding-right:25px}
+.stage-top{height:58px;position:relative;display:flex;align-items:center;gap:0}
+.stage-top span{width:58px;height:58px;border:1px solid #50565b;border-radius:50%;display:grid;place-items:center;background:#111315;color:#aeb6bc;font-size:12px;font-weight:900;z-index:2}
+.stage-top i{display:block;position:absolute;left:57px;right:0;height:2px;background:#3a3f43}
+.service-stage:last-child .stage-top i{display:none}
+.service-stage.active .stage-top span{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 0 0 8px rgba(226,0,21,.10)}
+.stage-icon{font-size:10px;letter-spacing:1.8px;font-weight:900;color:#ff3347;margin:28px 0 10px}
+.service-stage h3{font-size:21px;margin:0 0 9px}
+.service-stage p{font-size:13px;color:#9da6ad;max-width:190px;margin:0}
+.process-cta{background:var(--red);color:#fff;padding:42px 0}
+.process-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:35px}
+.process-cta .kicker{color:#ffdce0}
+.process-cta h2{font-size:34px;line-height:1.08;margin:7px 0}
+.process-cta p{margin:0;color:#ffe8ea;font-size:14px}
+.process-cta .btn.dark{background:#111315;color:#fff;min-width:205px}
+.process-cta .btn.dark span{margin-left:8px;font-size:18px}
+@media(max-width:900px){
+ .process-intro{grid-template-columns:1fr;gap:18px}
+ .service-line{grid-template-columns:1fr;gap:0}
+ .service-line:before{left:28px;right:auto;top:29px;bottom:29px;width:1px;height:auto}
+ .service-stage{padding:0 0 32px 0;display:grid;grid-template-columns:58px 1fr;column-gap:20px}
+ .stage-top{grid-row:1 / span 3;height:58px}
+ .stage-top i{display:none}
+ .stage-icon{margin:0 0 4px;align-self:end}
+ .service-stage h3{margin:0}
+ .service-stage p{grid-column:2;max-width:520px}
+ .process-cta-inner{display:block}
+ .process-cta .btn{margin-top:22px}
+}
+@media(max-width:600px){
+ .process-section{padding:70px 0 55px}
+ .process-intro{margin-bottom:45px}
+ .process-intro h2{font-size:36px}
+ .process-cta h2{font-size:29px}
+}
+
+</style>
+</head>
+<body>
+<div class="top"><div class="container"><span>Authorised Bosch Car Service</span><span>Professional Multi-Brand Car Care</span></div></div>
+<header><div class="container nav">
+<a class="brand" href="index.html"><div class="mark">BOSCH<br>SERVICE</div><div><strong>PRANJALI AUTOMOBILES</strong><small>Authorised Bosch Car Service</small></div></a>
+<div class="links"><a href="#services">Services</a><a href="#why">Why Us</a><a href="#process">Process</a><a href="parts.html">Parts &amp; Enquiries</a></div>
+<a class="btn red header-book" href="appointment.html">Book an Appointment</a>
+<a class="btn outline parts-mobile" href="parts.html">Parts</a></div></header>
+
+<section class="hero"><div class="container"><div class="hero-content"><div class="eyebrow"><span>Pranjali Automobiles</span> · Authorised Bosch Car Service</div><h1>Professional Car Care. Bosch Expertise.</h1><p>Professional multi-brand car servicing, diagnostics and repairs by Pranjali Automobiles.</p><div class="hero-actions"><a class="btn btn-red" href="appointment.html">Book an Appointment</a><a class="btn btn-outline" href="#services">Explore Services</a></div></div></div></section>
+
+<div class="trust"><div class="container"><div>MULTI-BRAND SERVICE</div><div>BOSCH DIAGNOSTICS</div><div>PROFESSIONAL WORKSHOP</div><div>TRANSPARENT SERVICE</div></div></div>
+
+<section id="services"><div class="container"><div class="head"><div class="kicker">Our Services</div><h2>Everything your car needs, under one roof.</h2><p class="lead">From periodic maintenance to diagnostics and repairs, choose the service your vehicle needs.</p></div>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Periodic Service</h3><p>Scheduled maintenance, oil and filter service, fluid checks and inspection.</p></div>
+<div class="card"><div class="num">02</div><h3>Engine & Diagnostics</h3><p>Vehicle diagnostics, warning-light checks, engine performance and repair support.</p></div>
+<div class="card"><div class="num">03</div><h3>Brake Service</h3><p>Brake inspection, pads, discs, brake fluid and brake-system diagnosis.</p></div>
+<div class="card"><div class="num">04</div><h3>AC Service</h3><p>AC performance checks, diagnosis, cooling-system inspection and repair.</p></div>
+<div class="card"><div class="num">05</div><h3>Battery & Electrical</h3><p>Battery checks, charging systems, electrical diagnosis and starting-system inspection.</p></div>
+<div class="card"><div class="num">06</div><h3>Suspension & Steering</h3><p>Suspension inspection, steering checks, repairs and wheel-alignment support.</p></div>
+<div class="card"><div class="num">07</div><h3>Tyre Services</h3><p>Tyre inspection, replacement support, condition checks and wheel alignment.</p></div>
+<div class="card"><div class="num">08</div><h3>Clutch & Transmission</h3><p>Clutch inspection, repairs, replacement and transmission service where applicable.</p></div>
+</div></div></section>
+
+<section class="alt" id="why"><div class="container split"><div><div class="kicker">Why Pranjali Automobiles</div><h2>Service built around diagnosis, transparency and professional execution.</h2><p class="lead">Understand the vehicle, explain the requirement, get approval and perform the appropriate service.</p><div class="list"><div class="item"><span class="check">✓</span><span><b>Bosch Expertise</b><br>Access to Bosch automotive technology and service expertise.</span></div><div class="item"><span class="check">✓</span><span><b>Multi-Brand Capability</b><br>Professional support across multiple vehicle makes.</span></div><div class="item"><span class="check">✓</span><span><b>Professional Diagnostics</b><br>Appropriate checks before repair decisions.</span></div><div class="item"><span class="check">✓</span><span><b>Transparent Communication</b><br>Clear explanation of findings and recommended work.</span></div></div></div>
+<div class="darkpanel"><div class="kicker">Bosch-backed approach</div><h2>Technology that helps find the problem.</h2><p>Modern vehicles need more than visual inspection. Professional diagnostics can help identify faults and guide the right repair path.</p></div></div></section>
+
+<section class="process-section" id="process">
+  <div class="container">
+    <div class="process-intro">
+      <div>
+        <div class="kicker">OUR SERVICE METHOD</div>
+        <h2>From your concern<br>to a confident handover.</h2>
+      </div>
+      <p>Every vehicle follows a structured journey — understand the concern, diagnose the requirement, service the vehicle and explain the outcome.</p>
+    </div>
+
+    <div class="service-line">
+      <div class="service-stage active">
+        <div class="stage-top"><span>01</span><i></i></div>
+        <div class="stage-icon">BOOK</div>
+        <h3>Schedule</h3>
+        <p>Tell us what your car needs and choose your preferred appointment date.</p>
+      </div>
+
+      <div class="service-stage">
+        <div class="stage-top"><span>02</span><i></i></div>
+        <div class="stage-icon">CHECK</div>
+        <h3>Inspect</h3>
+        <p>We review the vehicle condition and understand the customer's concern.</p>
+      </div>
+
+      <div class="service-stage">
+        <div class="stage-top"><span>03</span><i></i></div>
+        <div class="stage-icon">SCAN</div>
+        <h3>Diagnose</h3>
+        <p>Required checks and diagnostics help identify the service requirement.</p>
+      </div>
+
+      <div class="service-stage">
+        <div class="stage-top"><span>04</span><i></i></div>
+        <div class="stage-icon">FIX</div>
+        <h3>Service</h3>
+        <p>Approved service or repair work is carried out professionally.</p>
+      </div>
+
+      <div class="service-stage">
+        <div class="stage-top"><span>05</span><i></i></div>
+        <div class="stage-icon">READY</div>
+        <h3>Handover</h3>
+        <p>The vehicle is checked and the completed service is explained.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process-cta">
+  <div class="container process-cta-inner">
+    <div>
+      <div class="kicker">READY WHEN YOU ARE</div>
+      <h2>Your next service starts with one appointment.</h2>
+      <p>Share your vehicle details and preferred date. Our team will contact you for confirmation.</p>
+    </div>
+    <a class="btn dark" href="appointment.html">Book an Appointment <span>→</span></a>
+  </div>
+</section>
+
+<footer><div class="container"><div class="foot"><div><div class="brand"><div class="mark">BOSCH<br>SERVICE</div><div><strong>PRANJALI AUTOMOBILES</strong><small style="color:#aeb6bc">Authorised Bosch Car Service</small></div></div><p>Professional multi-brand car servicing, diagnostics and repair support.</p></div><div><b>Services</b><a href="#services">Periodic Service</a><a href="#services">Diagnostics</a><a href="#services">Brake Service</a><a href="#services">AC Service</a></div><div><b>Contact & Appointment</b><a href="appointment.html">Book an Appointment</a><a href="parts.html">Parts &amp; Enquiries</a><p>+91 78880 88554<br>+91 91454 77736</p><p>Monday – Sunday, 9:00 AM – 7:30 PM</p><p>Shade No. 2, Gat No. 33, Opposite Shell Petrol Pump, Back of Jatra Hotel, Bhugaon, Bhukum, Pune, Maharashtra 412115</p><a href="https://www.google.com/maps?vet=10CAAQoqAOahcKEwjg0Y3znaKXAxUAAAAAHQAAAAAQDA..i&rlz=1C5CHFA_enIN1178IN1179&sca_esv=a2875db628506375&mstk=AUtExfDDkLTNrvIhC_AOqPT08uFe31fW75VKEylQhGfpLeW0SGnSHUa54k87JR0UhMvWznyoFk1DCCcTIlEk-sYyyI0ZnxXKVxaEBC1O4qyK0DSwSHIsu9vJPQ6zYvpWoO3bw7UtlPhVUDpovYzREkWIVBIM8YQVoZyRvno0HnOVs7Dyw3q6qWUg1cAMztmJEAPFtZuQMm4EGAr4Txvxff25b0T2f6vlIkpc0eBkW5Zbjdlofx4uqsqozexHrXVwSAn6m1HKujWWCRZ288fJLPStecGV&pvq=Cg0vZy8xMXh5dmRoMjBsgAEBkAEB&fvr=1&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3bc2bd20a00cf5df:0x15b56a5e718f0bcb" target="_blank" rel="noopener">Open Google Maps →</a></div></div><div class="copy">© 2026 Pranjali Automobiles. All Rights Reserved.</div></div></footer>
+</body>
+</html>
