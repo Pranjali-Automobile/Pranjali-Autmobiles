@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -62,15 +63,7 @@ footer{background:#0d0f11;color:#fff;padding:25px 0;font-size:12px}footer .conta
 <footer><div class="container"><span>© 2026 Pranjali Automobiles</span><span>Authorised Bosch Car Service</span></div></footer>
 
 <script>
-/*
-  EMAIL SETUP — WEB3FORMS
-  1. Create an access key at https://web3forms.com/
-  2. Enter contact@pranjaliautomobiles.com as the recipient email.
-  3. Verify that inbox and copy the generated access key.
-  4. Replace the placeholder below with that access key.
-  Do not publish this form until the key is configured and tested.
-*/
-const WEB3FORMS_ACCESS_KEY = "PASTE_WEB3FORMS_ACCESS_KEY_HERE";
+const WEB3FORMS_ACCESS_KEY = "22953310-5e3a-4196-b8b5-bc1c4a5df346";
 
 const dateInput = document.getElementById("date");
 const today = new Date();
@@ -88,12 +81,6 @@ document.getElementById("appointmentForm").addEventListener("submit", async func
   success.style.display = "none";
   error.style.display = "none";
 
-  if(!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY === "PASTE_WEB3FORMS_ACCESS_KEY_HERE"){
-    error.textContent = "The appointment form is not connected yet. Please call the workshop to book.";
-    error.style.display = "block";
-    return;
-  }
-
   btn.disabled = true;
   btn.textContent = "Sending...";
 
@@ -101,8 +88,6 @@ document.getElementById("appointmentForm").addEventListener("submit", async func
   formData.append("access_key", WEB3FORMS_ACCESS_KEY);
   formData.append("subject", "New Appointment Request - Pranjali Automobiles");
   formData.append("from_name", "Pranjali Automobiles Website");
-  formData.append("to", "contact@pranjaliautomobiles.com");
-  formData.append("botcheck", "");
 
   try{
     const response = await fetch("https://api.web3forms.com/submit", {
